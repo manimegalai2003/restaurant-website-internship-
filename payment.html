@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment - Aromee </title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <style>
+    body {
+      background-color: black;
+      color: white;
+      font-family: 'Poppins', sans-serif;
+      padding: 30px;
+    }
+
+    .payment-container {
+      max-width: 700px;
+      margin: 30px auto;
+      background-color: #2d2d2d;
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: 0 0 15px rgba(255, 165, 0, 0.5);
+    }
+
+    h1 {
+      text-align: center;
+      font-family: 'Brush Script MT', cursive;
+      font-size: 60px;
+      color: orange;
+      margin-bottom: 30px;
+    }
+
+    label {
+      font-size: 18px;
+      color: orange;
+    }
+
+    .form-control {
+      background-color: #3a3a3a;
+      color: white;
+      border: none;
+      border-radius: 10px;
+    }
+
+    .form-control:focus {
+      box-shadow: 0 0 5px orange;
+    }
+
+    .pay-btn {
+      display: block;
+      width: 100%;
+      background-color: orange;
+      color: black;
+      border: none;
+      border-radius: 20px;
+      padding: 15px;
+      font-size: 20px;
+      margin-top: 20px;
+    }
+
+    .pay-btn:hover {
+      background-color: palegoldenrod;
+    }
+
+    .amount {
+      text-align: center;
+      font-size: 24px;
+      margin-bottom: 20px;
+      color: white;
+    }
+
+    .order-summary {
+      background-color: #3a3a3a;
+      border-radius: 10px;
+      padding: 15px;
+      margin-bottom: 25px;
+    }
+
+    .order-summary h4 {
+      color: orange;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .order-summary ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .order-summary li {
+      display: flex;
+      justify-content: space-between;
+      padding: 5px 0;
+      border-bottom: 1px solid #555;
+    }
+
+    .order-summary li:last-child {
+      border-bottom: none;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Payment</h1>
+
+  <div class="payment-container">
+    <div class="order-summary">
+      <h4>Your Order Summary</h4>
+      <ul id="orderItems"></ul>
+      <p class="amount" id="amount">Total Amount: ₹0</p>
+    </div>
+
+    <form id="paymentForm">
+      <div class="mb-3">
+        <label for="name">Full Name</label>
+        <input type="text" class="form-control" id="name" placeholder="Enter your name" required>
+      </div>
+
+      <div class="mb-3">
+        <label for="address">Delivery Address</label>
+        <textarea class="form-control" id="address" rows="2" placeholder="Enter delivery address" required></textarea>
+      </div>
+
+      <div class="mb-3">
+        <label>Payment Method</label><br>
+        <div class="form-check">
+          <input class="form-check-input" type="radio" name="paymentMethod" id="upi" value="UPI" checked>
+          <label class="form-check-label" for="upi">UPI</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="radio" name="paymentMethod" id="cod" value="Cash on Delivery">
+          <label class="form-check-label" for="cod">Cash on Delivery</label>
+        </div>
+      </div>
+
+      <button type="submit" class="pay-btn">Proceed to Pay</button>
+    </form>
+  </div>
+
+  <script>
+    
+    const cartItems = JSON.parse(localStorage.getItem("cartItems")) || [];
+    const orderList = document.getElementById("orderItems");
+    let total = 0;
+
+    cartItems.forEach(item => {
+      const li = document.createElement("li");
+      const name = item.name || item;
+      const price = item.price || 150;
+      li.innerHTML = `<span>${name}</span> <span>₹${price}</span>`;
+      orderList.appendChild(li);
+      total += price;
+    });
+
+    document.getElementById("amount").innerText = "Total Amount: ₹" + total;
+
+    document.getElementById("paymentForm").addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      const name = document.getElementById("name").value;
+      const address = document.getElementById("address").value;
+      const method = document.querySelector('input[name="paymentMethod"]:checked').value;
+
+      const orderData = {
+        name,
+        address,
+        method,
+        total,
+        cartItems
+      };
+      localStorage.setItem("orderData", JSON.stringify(orderData));
+
+      if (method === "UPI") {
+        const upiId = prompt("Enter your UPI ID (e.g., name@upi):");
+        if (upiId) {
+          alert("UPI Payment Successful ");
+          window.location.href = "order.html";
+        } else {
+          alert("UPI Payment Cancelled ");
+        }
+      } else if (method === "Cash on Delivery") {
+        alert("Order placed successfully! Pay on delivery.");
+        window.location.href = "order.html";
+      }
+    });
+  </script>
+
+</body>
+</html>

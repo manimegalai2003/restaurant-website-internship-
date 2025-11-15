@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        body{
+            background-color: black;
+            width: auto;
+            height: auto;
+        }
+
+        @media (max-width: 1000px) {
+            body {
+                background-color: lightgray;
+            }
+        }
+        h1{
+            font-family: 'Great Vibes', cursive;
+            color: white;
+            margin-left: 890px;
+            font-size: 50px;
+        }
+         @media (max-width: 1000px) {
+             h1 {
+                margin-left: 20px;
+            }
+        }
+          h4{
+            font-family: 'Great Vibes', cursive;
+            color: white;
+            margin-left: 900px;
+        }
+        @media (max-width: 1000px) {
+             h4 {
+                margin-left: 20px;
+            }
+        }
+        p{
+            font-family: 'Playfair Display', serif;
+            margin-left: 650px;
+            color: white;
+            font-size: 20px;
+        }
+        @media (max-width: 1000px) {
+            h1, h4, p {
+                margin-left: 20px;
+            }
+        }
+        .c1{
+            font-family: 'Satisfy', cursive;
+            background-color: orange;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 10px;
+            margin-left: 910px;
+        }
+        .c1:hover{
+            background-color: palegoldenrod;
+            
+        }
+        div{
+            text-align: left;
+            margin-top: 50px;
+            margin-left: 50px;
+            
+        }
+        nav{
+            padding: 10px;
+            text-align: center;
+            color: white;
+            
+        }
+        @media (max-width: 1000px) {
+            nav {
+                text-align: left;
+            }
+        }
+        a{
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-family: 'Arial', sans-serif;
+            font-size: 18px;
+        }
+        a:hover{
+            color: orange;
+        }
+        .search-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px;
+}
+
+.search-box input {
+  width: 250px;
+  padding: 10px;
+  border: 2px solid #ff9900;
+  border-radius: 25px 0 0 25px;
+  outline: none;
+  font-size: 16px;
+}
+
+.search-box button {
+  padding: 10px 20px;
+  border: none;
+  background-color: #ff9900;
+  color: white;
+  border-radius: 0 25px 25px 0;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.search-box button:hover {
+  background-color: palegoldenrod;
+  
+}
+.rounded-circle {
+    width: 140px;
+    height: 140px;
+    margin-top: 20px;
+    margin-left: 130px;
+    background-color: white;
+
+}  
+.c5{
+            font-family: 'Satisfy', cursive;
+            background-color: white;
+            color: black;
+            border: none;
+            border-radius: 10px;
+            height:50px;
+            width: 150px;
+        }
+        .c5:hover{
+            background-color: palegoldenrod;
+            
+        }
+        form input{
+            width: 450px;
+            height: 40px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            margin-left: 150px;
+        }
+        form label{
+            font-family: 'Arial', sans-serif;
+            color: white;
+            font-size: 18px;
+            margin-left: 150px;
+        }
+        .carousel-item p{
+            font-family: 'Playfair Display', serif;
+            font-size: 20px;
+            margin: 0 200px;
+            border-color: white;
+            
+        }
+        .c12{
+            color: white;
+            background-color: rgb(42, 41, 38);
+            height: auto;
+            margin-right: 50px;
+            border: 3px solid orange;
+            border-radius: 10px;
+        }
+        html, body {
+  overflow-x: hidden;  
+  max-width: 100%;
+}
+
+
+img, iframe {
+  max-width: 100%;
+}
+
+table {
+  width: 100%;
+  display: block;
+  overflow-x: auto;
+}
+
+
+@media (max-width: 768px) {
+  h1, h4, p, form label, form input {
+    margin-left: 20px !important;
+  }
+
+  .rounded-circle {
+    margin-left: auto !important;
+    margin-right: auto !important;
+    display: block;
+  }
+
+  .carousel-item p {
+    margin: 0 20px !important;
+    text-align: center;
+  }
+
+  .c6 {
+    width: 100% !important;
+    height: auto !important;
+    background-size: cover;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(255, 165, 0, 0.4);
+  }
+
+  .c10 {
+    margin-left: auto !important;
+    margin-right: auto !important;
+    text-align: center;
+  }
+}
+ .carousel-caption {
+  background: rgba(0, 0, 0, 0.6);
+  border-radius: 20px;
+  padding: 25px;
+  bottom: 120px;
+}
+
+.carousel-caption h2 {
+  color: orange;
+  font-family: 'Brush Script MT', cursive;
+  font-size: 50px;
+}
+
+.carousel-caption p {
+  font-size: 18px;
+  color: #f0f0f0;
+}
+
+
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(1);
+}
+
+    
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a> 
+        <a href="menu.html">Menu</a> 
+        <a href="about.html">About Us</a> 
+        <a href="contact.html">Contact</a>
+    
+<div style="display: inline-block; margin-left: 20px;" class="search-box">
+  <input type="text" placeholder="Search your favorite dish...">
+  <button>Search</button>
+</div>
+<span style="float: right; margin-right: 20px; margin-top: 30px;">
+            <a href="profile.html"><i class="fa-solid fa-user"></i></a>
+        <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+        <a href="login.html"><button style="background-color: orange; color: black; border-radius: 10px; border: none; width: 100px;height: 50px;font-weight: bold;">Login</button></a>
+       <a href="login.html"><button style="background-color: orange; color: black; border-radius: 10px; border: none; width: 100px;height: 50px;font-weight: bold;">Logout</button></a>
+  
+      </span>  
+        
+    </nav>
+    
+<section class="mt-5">
+  <h1 style="text-align:center; color:orange; font-family:'Brush Script MT'; font-size:60px;">Top Selling Dishes</h1>
+
+  <div id="topSellingCarousel" class="carousel slide mt-4" data-bs-ride="carousel" data-bs-interval="4000">
+
+    <div class="carousel-inner">
+      <div class="carousel-item active" style="background-image:url(https://images.unsplash.com/photo-1592312406345-c6f552c9619f?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjN8fHBhc3RhJTIwZGlzaCUyMHdpdGglMjBibGFjayUyMGJhY2tncm91bmR8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600); height: 70vh; background-size:cover; background-position:center;">
+        <div class="carousel-caption">
+          <h2>Classic Pasta</h2>
+          <p>Creamy Alfredo pasta with Italian herbs </p>
+          <button class="btn btn-warning" onclick="window.location.href='pasta.html'">Order Now</button>
+        </div>
+      </div>
+
+      <div class="carousel-item" style="background-image:url('https://images.unsplash.com/photo-1586190848861-99aa4a171e90?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=880'); height:70vh; background-size:cover; background-position:center;">
+        <div class="carousel-caption">
+          <h2>Juicy Burger</h2>
+          <p>Loaded with cheese, veggies, and love </p>
+          <button class="btn btn-warning" onclick="window.location.href='burger.html'">Order Now</button>
+        </div>
+      </div>
+
+      <div class="carousel-item" style="background-image:url('https://images.unsplash.com/photo-1592011432621-f7f576f44484?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Z3JpbGxlZCUyMGNoaWNrZW58ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600'); height:70vh; background-size:cover; background-position:center;">
+        <div class="carousel-caption">
+          <h2>Grilled Chicken Platter</h2>
+          <p>Juicy and smoky — the crowd’s favorite </p>
+          <button class="btn btn-warning" onclick="window.location.href='fried chick.html'">Order Now</button>
+        </div>
+      </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#topSellingCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#topSellingCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+</section>
+
+
+<section class="mt-5">
+  <h1 style="text-align:center; color:orange; font-family:'Brush Script MT'; font-size:60px;">Hot Selling Dishes</h1>
+
+  <div id="hotSellingCarousel" class="carousel slide mt-4" data-bs-ride="carousel" data-bs-interval="4000">
+
+
+    <div class="carousel-inner">
+      <div class="carousel-item active" style="background-image:url('https://images.unsplash.com/photo-1558701260-b19a86d62b30?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8cGl6emElMjBkaXNoJTIwd2l0aCUyMGJsYWNrJTIwYmFja2dyb3VuZHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600'); height:70vh; background-size:cover; background-position:center;">
+        <div class="carousel-caption">
+          <h2>Cheesy Margherita Pizza</h2>
+          <p>Hot, cheesy, and baked to perfection </p>
+          <button class="btn btn-warning" onclick="window.location.href='pizza.html'">Order Now</button>
+        </div>
+      </div>
+
+      <div class="carousel-item" style="background-image:url('https://images.unsplash.com/photo-1585238341710-4d3ff484184d?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjZ8fGJ1cmdlciUyMGRpc2glMjB3aXRoJTIwYmxhY2slMjBiYWNrZ3JvdW5kfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600'); height:70vh; background-size:cover; background-position:center;">
+        <div class="carousel-caption">
+          <h2>Spicy Paneer burger</h2>
+          <p>Marinated, grilled, and irresistibly hot </p>
+          <button class="btn btn-warning" onclick="window.location.href='burger.html'">Order Now</button>
+        </div>
+      </div>
+
+      <div class="carousel-item" style="background-image:url('https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8ZnJlbmNoJTIwZnJpZXMlMjBkaXNoJTIwd2l0aCUyMGJsYWNrJTIwYmFja2dyb3VuZHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600'); height:70vh; background-size:cover; background-position:center;">
+        <div class="carousel-caption">
+          <h2>Crispy Fries</h2>
+          <p>Golden, crunchy, and absolutely addictive </p>
+          <button class="btn btn-warning" onclick="window.location.href='french.html'">Order Now</button>
+        </div>
+      </div>
+    </div>
+
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#hotSellingCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#hotSellingCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+</section>
+
+  
+  <br><br>
+    <div style="background-image: url(bg.png); background-size: cover; background-repeat: no-repeat; height: 450px;">
+        <h1>Aromee</h1 ><br>
+        <h4>Fast Food Restaurant</h4><br>
+    <p>Welcome to <strong>Aromee</strong>, where every bite is bursting with flavor! <br><br>
+We serve fresh, delicious fast food made with quality ingredients and a touch of love. <br><br>
+From crispy fries to juicy burgers, enjoy a quick meal that never compromises on taste.</p>
+<br><br>
+<button class="c1"> <a href="menu.html" >Order Now</a></button>
+    </div>
+    <hr>
+    <table>
+        <th>
+            <div class="c2" style=" background-color: rgb(238, 160, 64); height: 350px; width: 400px; margin-left: 100px;border-radius: 50px;">
+                <img src="pizza.png" alt="" class="rounded-circle">
+                <div style="margin-left: 150px; font-family: 'Brush Script MT', cursive; font-weight: bold; font-size: 40px;margin-top: 20px;">
+                <h3>Pizza Days</h3>
+                <h2>15% <sub>off</sub></h2>
+                </div>
+                <br>
+                <a href="burger.html" style="margin-left: 120px;"><button class="c5">Order Now <i class="fa-solid fa-cart-shopping"></i></button></a>
+
+            </div>
+        </th>
+        <th>
+            <div class="c3" style=" background-color: rgb(238, 160, 64); height: 350px; width: 400px; margin-left: 100px; border-radius: 50px;">
+                <img src="pasta.jpg" alt="" class="rounded-circle">
+                <div style="margin-left: 150px; font-family: 'Brush Script MT', cursive; font-weight: bold; font-size: 40px;margin-top: 20px;">
+                <h3>Pasta Days</h3>
+                <h2>20% <sub>off</sub></h2>
+                </div>
+                <br>
+                <a href="pasta.html" style="margin-left: 120px;"><button class="c5">Order Now <i class="fa-solid fa-cart-shopping"></i></button></a>
+            </div>
+        </th>
+        <th>
+            <div class="c3" style=" background-color: rgb(238, 160, 64); height: 350px; width: 400px; margin-left: 100px; border-radius: 50px;">
+                <img src="ff.png" alt="" class="rounded-circle">
+                <div style="margin-left: 150px; font-family: 'Brush Script MT', cursive; font-weight: bold; font-size: 40px;margin-top: 20px;">
+                <h3>Saturday Days</h3>
+                <h2>10% <sub>off</sub></h2>
+                </div>
+                <br>
+                <a href="french.html" style="margin-left: 120px;"><button class="c5">Order Now <i class="fa-solid fa-cart-shopping"></i></button></a>    
+            </div>
+        </th> 
+    </table>
+    <br><br>
+    <div class="c6" style="background-image: url(about.png); background-size: cover; background-repeat: no-repeat; height: 800px; width: 1400px;box-shadow: 0 0 15px rgba(239, 141, 5, 0.799);">
+    <!-- <h1 style="margin-left: 650px; font-family: 'Brush Script MT', cursive; font-weight: bold;">About Us</h1> -->
+    <p style="margin-left: 700px; padding-top: 300px;">We are Aromee! <br><br> At Aromee, we are passionate about delivering delicious fast food that satisfies your cravings. Our mission is to provide high-quality meals made from fresh ingredients, served quickly and with a smile. Whether you're in the mood for a juicy burger, crispy fries, or a cheesy pizza, we've got you covered. Join us for a flavorful experience that keeps you coming back for more!</p>
+    <br>
+    <a href="about.html"><button class="c1" style="margin-left: 700px;">Learn More</button></a> 
+    </div>
+    <br>
+    <table>
+        <th>
+            <div class="c7">
+  <h1 style="font-family: Brush Script MT; margin-left: 150px;">Book A Table</h1>
+
+  <form 
+    action="https://formspree.io/f/mzzypdoo" 
+    method="POST"
+    id="bookingForm">
+
+    <label for="name">Name</label><br>
+    <input type="text" name="name" id="name" required><br>
+
+    <label for="email">Email</label><br>
+    <input type="email" name="email" id="email" required><br>
+
+    <label for="phone">Phone Number</label><br>
+    <input type="tel" name="phone" id="phone" required><br>
+
+    <label for="persons">How many persons</label><br>
+    <input type="number" name="persons" id="persons" min="1" required><br>
+
+    <label for="date">Date</label><br>
+    <input type="date" name="date" id="date" required><br><br>
+
+    <button type="submit"
+      style="background-color: orange; border: none; width: 110px; height: 50px; border-radius: 20px; margin-left: 150px; font-family: Brush Script MT; font-size: 25px;">
+      Book Now
+    </button>
+  </form>
+
+  <p id="responseMessage" style="margin-left:150px; font-family: Poppins; color: green;"></p>
+</div>
+        </th>
+        <th>
+            <div class="c8">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3915.40807312257!2d76.98158727480957!3d11.08293358908508!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba8f78403e3469d%3A0x7717057d44de1f9f!2sKOVAI%20MIRAS!5e0!3m2!1sen!2sin!4v1762309869406!5m2!1sen!2sin" style="border-radius: 20px;" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </th>
+    </table>
+    <br>
+<div class="c9">
+<h1 style="margin-left: 450px;">What says our customers</h1>
+</div>
+<div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+ <div class="carousel-inner">
+ <div class="carousel-item active">
+   <div class="c10" style="margin-left: 450px;">
+<img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e" alt="photo" class="rounded-circle" style=" border: 5px solid orange">
+</div> 
+ <p>“Delicious food and cozy ambiance!” <br>
+I recently visited Aromee Restaurant, and the experience was amazing! The food was full of authentic flavors, and every dish was freshly prepared. brThe warm lighting and comfortable seating made it a perfect spot for a family dinner. Highly recommended!</p>
+ </div>
+ <div class="carousel-item">
+     <div class="c10" style="margin-left: 450px;">
+<img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e" alt="photo" class="rounded-circle" style=" border: 5px solid orange">
+</div> 
+<p>“Excellent service and tasty dishes!” <br>
+The staff at Aromee are super friendly and attentive. They ensured we had everything we needed without being intrusive. The butter chicken and garlic naan were outstanding. Definitely coming back soon!</p>
+ </div>
+ <div class="carousel-item">
+     <div class="c10" style="margin-left: 450px;">
+<img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d" alt="photo" class="rounded-circle" style=" border: 5px solid orange">
+</div> 
+ <p>“Good variety and quick service” <br>
+I loved how quickly the food was served despite the crowd. The menu offers a wide range of Indian and continental options. The desserts, especially the gulab jamun, were heavenly!</p>>
+ </div>
+ <div class="carousel-item">
+     <div class="c10" style="margin-left: 450px;">
+<img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91" alt="photo" class="rounded-circle" style=" border: 5px solid orange">
+</div> 
+ <p>“Perfect place for celebrations” <br>
+We celebrated my friend’s birthday here, and the staff went the extra mile to make it special. The decoration, food, and music created such a lovely atmosphere. It’s now our go-to restaurant for every occasion.</p>
+ </div>
+ <div class="carousel-item">
+     <div class="c10" style="margin-left: 450px;">
+<img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?auto=format&fit=crop&w=600&q=80" alt="photo" class="rounded-circle" style=" border: 5px solid orange">
+</div> 
+ <p>“Affordable and tasty meals” <br>
+Aromee Restaurant offers restaurant-quality dishes at very reasonable prices. The portion sizes are generous, and the presentation is beautiful. Great value for money!</p>
+ </div>
+
+ </div>
+ <div class="mt-4" style="text-align: center; color: white;">
+      <button class="btn btn-outline-secondary me-2" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+        <i class="fa-solid fa-backward"></i> Previous
+      </button>
+      <button class="btn btn-outline-secondary" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+        Next <i class="fa-solid fa-forward"></i>
+      </button>
+    </div>
+ </div>
+<br><br>
+ <footer>
+  <div class="c12">
+    <div class="container-fluid" style="margin-left: 100px;">
+      <div class="row">
+        <div class="col-md-3">
+          <h3 style="font-family: Brush Script MT;font-weight:bold;">Contact Us</h3>
+          <br>
+          <ol style="list-style-type: none; padding: 0;">
+          <li> <i class="fa-solid fa-location-dot"></i> Saravanampatty, Coimbatore </li><br>
+          <li><i class="fa-solid fa-phone"></i> Call +0123 456 789</li>  <br>
+          <li><i class="fa-solid fa-envelope"></i> aromee@gmail.com</li>     
+          </ol>
+          
+        </div>
+         <div class="col-md-4">
+            <h3 style="font-family: Brush Script MT; margin-left: 150px;font-weight: bold;">Aromee</h3>
+            <br>
+          <ul style="list-style-type: none; padding: 0;">
+            <li >Necessary, making this the first true generator on the internet, It uses a dictionary of over 200 latin words, combined with</li>
+            <br>
+            <li style="margin-left: 150px;"> <a href="https://www.facebook.com/"><i class="fa-brands fa-facebook"></i></a>
+        <a href="https://www.instagram.com/accounts/login/?hl=en"><i class="fa-brands fa-instagram"></i></a>
+    <a href="https://x.com/i/flow/login?lang=en-id"><i class="fa-brands fa-square-x-twitter"></i></a>
+          </ul>
+         </div>
+
+         <div class="col-md-3">
+            <h3 style="font-family: Brush Script MT;font-weight: bold;">Opening Hours</h3>
+            <br>
+          <ul style="list-style-type: none; padding: 0;">
+            <li>Everyday</li>
+            <br>
+            <li>10.00 Am - 10.00 Pm</li>
+          </ul>
+         </div>
+        </div>
+      </div>
+    </div>
+</footer>
+    <br><br>
+    <footer style=" color: white; font-family: Arial, sans-serif; background-color: black; margin-left: px;">
+    <p>&copy; 2025 Aromee Restaurant | Designed by Aromee Team</p>
+  </footer>
+<script>
+  
+  const searchButton = document.querySelector('.search-box button');
+  const searchInput = document.querySelector('.search-box input');
+
+ 
+  searchButton.addEventListener('click', function() {
+    const query = searchInput.value.toLowerCase().trim();
+
+    if (query.includes('pizza')) {
+      window.location.href = 'pizza.html';
+    } else if (query.includes('burger')) {
+      window.location.href = 'burger.html';
+    } else if (query.includes('pasta')) {
+      window.location.href = 'pasta.html';
+    } else if (query.includes('fries') || query.includes('french fries')) {
+      window.location.href = 'french.html';
+    } else if (query.includes('fried chicken')) {
+      window.location.href = 'fried chick.html';
+    } else if (query.includes('momo') || query.includes('momos')) {
+      window.location.href = 'momos.html';
+    } else if (query.includes('sandwich')) {
+      window.location.href = 'sandwich.html';
+    } else if (query.includes('taco') || query.includes('tacos')) {
+      window.location.href = 'taco.html';
+    } else if (query.includes('noodle') || query.includes('noodles')) {
+      window.location.href = 'noodles.html';
+    } else {
+      alert('Dish not found! Please try another item.');
+    }
+  });
+
+  searchInput.addEventListener('keypress', function(e) {
+    if (e.key === 'Enter') {
+      searchButton.click();
+    }
+  });
+  const form = document.getElementById("bookingForm");
+  const responseMessage = document.getElementById("responseMessage");
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+
+    const formData = new FormData(form);
+
+    const res = await fetch(form.action, {
+      method: "POST",
+      body: formData,
+      headers: { "Accept": "application/json" }
+    });
+
+    if (res.ok) {
+      responseMessage.textContent = "Table booked successfully!";
+      form.reset();
+    } else {
+      responseMessage.textContent = "Something went wrong. Please try again.";
+    }
+  });
+</script>
+
+</body>
+</html>
